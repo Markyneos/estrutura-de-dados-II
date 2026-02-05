@@ -1,0 +1,10 @@
+Marco | 10.00
+Kaiky | 10.00
+Marco | 11.00
+kaiky | 12.00
+Nicolas | 12.00
+Nicolle | 12.00
+Marco | 8.00
+Felipe | 5.00
+Sergio | 1.00
+Gabriel | 7.70
